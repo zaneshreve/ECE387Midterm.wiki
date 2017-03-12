@@ -6,6 +6,6 @@ As my midterm project for ECE387, I chose to make use of two nRF24L01+ (RF24) ra
 
 ## Components Used
 ### RF24
-The nRF24L01+ can operate as both a transmitter and receiver, making it versatile and perfect for this sort of project. The modules operate at a working frequency of 2.4 GHz. More about the RF24 can be seen [here](github.com/rf24_page).
+The nRF24L01+ can operate as both a transmitter and receiver, making it versatile and perfect for this sort of project. The modules operate at a working frequency of 2.4 GHz. More about the RF24 can be seen [here](https://github.com/zaneshreve/ECE387Midterm/wiki/RF24).
 ### Joysticks
 Two analog joysticks are used to capture the forward/backward and steering movements of the car's desired direction. 
