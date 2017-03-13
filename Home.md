@@ -5,6 +5,13 @@
 As my midterm project for ECE387, I chose to make use of two nRF24L01+ (RF24) radio transceiver modules in order to create a remote control car. The remote features dual joysticks to control the car's forward/backward and steering movements, and the car itself features a DC motor as a drive train and a servo motor-controlled steering system. The RF24 modules allow for quick, simple communication between the remote and car, and each module, along with other sensors and actuators required, is controlled by an Aruduino Uno.
 
 ## Components Used
+### Parts List
+* nRF24L01+ radio transceiver (x2)
+* Three-axis analog joystick (2-axis also works) (x2)
+* Servo motor (standard rotation) 
+* DC motor
+* Arduino Uno (x2)
+
 ### RF24
 The nRF24L01+ can operate as both a transmitter and receiver, making it versatile and perfect for this sort of project. The modules operate at a working frequency of 2.4 GHz. More about the RF24 can be found [here](https://github.com/zaneshreve/ECE387Midterm/wiki/RF24).
 ### Joysticks
