@@ -10,4 +10,8 @@ The nRF24L01+ can operate as both a transmitter and receiver, making it versatil
 ### Joysticks
 Two analog joysticks are used to capture the forward/backward and steering movements of the car's desired direction. Each joystick works as a dual-axis return-to-center potentiometer. Because it was desired to have two joysticks, one for speed control and one for steering, only one axis was used per joystick. The joysticks connect to Vcc and ground, and return a voltage between the two that can be read by the Arduino's analog input pins. To see how these joysticks were wired, see the wiring connections shown [here](https://github.com/zaneshreve/ECE387Midterm/wiki/Circuit-Wiring).
 ### Motors
-Both a DC motor and a servo motor are used to propel the car and control its direction.
+Both a DC motor and a servo motor are used to propel the car and control its direction, respectively. The wiring connections for both motors are found [here](https://github.com/zaneshreve/ECE387Midterm/wiki/Circuit-Wiring).
+
+The servo motor wires directly a pulse-width modulation (PWM) enabled pin on the Arudino, and its direction is controlled by data received from the steering joystick. The joystick's data is an integer between 0 and 1023, so it must first be mapped to a degree value between 0 and 180 to appropriately position the servo.
+
+The DC motor cannot be directly connected to the Arduino due to its current consumption being dangerous to the Arduino's hardware, so the DC motor is connected through a transistor H-bridge. This allows the motor to be controlled by an external power source, and also allows the motor to turn either direction (to allow for forward and reverse) without needing to switch any hardware.
