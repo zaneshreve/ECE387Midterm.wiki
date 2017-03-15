@@ -1,6 +1,16 @@
 # Wiring & Assembly
 There are two key aspects to this project: the remote control and the car itself. The remote features an Aruduino Uno, RF24 module, and two joysticks, making it less complex than the car. The car requires an Arduino Uno, RF24 module, a servo motor, and a DC motor connected via transistor H-bridge. 
 
-## Remote
+## Remote & Remote Wiring
 The assembly of the remote is fairly straightforward. The RF24 is connected to the Arduino's SPI pins, as well as pins 9 & 10 (as specified in my code). The joysticks both feature just three connections-VCC, ground, and either X or Y depending on the joystick. In my code, the joystick to control left/right motion connects the X pin to analog pin A0 on the Arduino, and the joystick to control front/back motion connects the Y pin to analog pin A1 on the Arduino.  
 ![Remote](https://github.com/zaneshreve/ECE387Midterm/blob/master/RemoteDiagram.jpg)
+
+##Car
+The assembly of the car is where most of this project's headaches occurred. Initially, I attempted to "create" my own vehicle in the spirit of DIY. However, this proved incredibly challenging and as time was running out on the deadline for this project, I ended up purchasing a cheap RC car from Walmart for its wheels and chassis. I used the existing steering system on this car, but attached my own servo motor in order for steering to be adjusted according to the joystick. 
+*PIC OF THAT*
+I was able to use the exiting drive motor in the rear of the car, but scrapped the existing drive control of the car in favor of my transistor H-bridge. While the end result is not the world's prettiest car, the functionality is what is important.
+
+##H-Bridge
+A transistor H-bridge is a simple circuit that allows a DC motor to operate in both directions without rewiring any connections. It makes use of 4 transistors, 4 resistors, and two control wires. This configuration allows the control wires to "switch" alternating pairs of transistors, controlling the direction of the motor. Because DC motors are known to be large current draws in Arduino projects, an external battery is used with the H-bridge to supply voltage to the motor.
+ This diagram shows the working of the H-bridge according to the control signals sent to the bridge, and the direction of the motor.  
+![H-Bridge](https://github.com/zaneshreve/ECE387Midterm/blob/master/HBridge.gif)
