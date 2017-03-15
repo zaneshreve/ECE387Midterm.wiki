@@ -11,6 +11,7 @@ The assembly of the car is where most of this project's headaches occurred. Init
 I was able to use the exiting drive motor in the rear of the car, but scrapped the existing drive control of the car in favor of my transistor H-bridge. While the end result is not the world's prettiest car, the functionality is what is important.
 
 ##H-Bridge
-A transistor H-bridge is a simple circuit that allows a DC motor to operate in both directions without rewiring any connections. It makes use of 4 transistors, 4 resistors, and two control wires. This configuration allows the control wires to "switch" alternating pairs of transistors, controlling the direction of the motor. Because DC motors are known to be large current draws in Arduino projects, an external battery is used with the H-bridge to supply voltage to the motor.
- This diagram shows the working of the H-bridge according to the control signals sent to the bridge, and the direction of the motor.  
+A transistor H-bridge is a simple circuit that allows a DC motor to operate in both directions without rewiring any connections. It makes use of 4 transistors, 4 resistors, and two control wires. This configuration allows the control wires to "switch" alternating pairs of transistors, controlling the direction of the motor. Because DC motors are known to be large current draws in Arduino projects, an external battery is used with the H-bridge to supply voltage to the motor. 
+
+This diagram shows the working of the H-bridge according to the control signals sent to the bridge, and the direction of the motor.  
 ![H-Bridge](https://github.com/zaneshreve/ECE387Midterm/blob/master/HBridge.gif)
