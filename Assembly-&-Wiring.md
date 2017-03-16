@@ -20,4 +20,7 @@ This diagram shows the working of the H-bridge according to the control signals 
 
 Following this H-bridge, an additional transistor made use of the Arduino's PWM ability to act as a switch and control the speed of the motor. 
 
+## Car Wiring
+The RF24 module for the car attaches to the same SPI pins as does the module for the remote, but the two control pins are different; for the car, the RF24 attaches at pins 7 & 8. 
+
 ## Project Evolution
