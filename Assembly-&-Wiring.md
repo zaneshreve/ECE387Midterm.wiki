@@ -1,4 +1,4 @@
-# Wiring & Assembly
+# Project Aspects
 There are two key aspects to this project: the remote control and the car itself. The remote features an Aruduino Uno, RF24 module, and two joysticks, making it less complex than the car. The car requires an Arduino Uno, RF24 module, a servo motor, and a DC motor connected via transistor H-bridge. 
 
 ## Remote & Remote Wiring
