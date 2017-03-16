@@ -1,6 +1,6 @@
 * [Home](https://github.com/zaneshreve/ECE387Midterm/wiki)
 * [RF24](https://github.com/zaneshreve/ECE387Midterm/wiki/RF24)
-..* [RF24 Library](https://github.com/zaneshreve/ECE387Midterm/wiki/RF24#library-used)
+ * [RF24 Library](https://github.com/zaneshreve/ECE387Midterm/wiki/RF24#library-used)
 * [Assembly & Wiring](https://github.com/zaneshreve/ECE387Midterm/wiki/Assembly-&-Wiring)
-..* [Project Evolution](https://github.com/zaneshreve/ECE387Midterm/wiki/Assembly-&-Wiring#project-evolution)
+ * [Project Evolution](https://github.com/zaneshreve/ECE387Midterm/wiki/Assembly-&-Wiring#project-evolution)
 * [Code Development](https://github.com/zaneshreve/ECE387Midterm/wiki/Code-Development)
