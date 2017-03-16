@@ -7,7 +7,8 @@ The assembly of the remote is fairly straightforward. The RF24 is connected to t
 
 ## Car
 The assembly of the car is where most of this project's headaches occurred. Initially, I attempted to "create" my own vehicle in the spirit of DIY. However, this proved incredibly challenging and as time was running out on the deadline for this project, I ended up purchasing a cheap RC car from Walmart for its wheels and chassis. I used the existing steering system on this car, but attached my own servo motor in order for steering to be adjusted according to the joystick. 
-*PIC OF THAT*
+![Steering](https://github.com/zaneshreve/ECE387Midterm/blob/master/Steering.jpg)  
+
 I was able to use the exiting drive motor in the rear of the car, but scrapped the existing drive control of the car in favor of my transistor H-bridge. While the end result is not the world's prettiest car, the functionality is what is important.
 
 ## H-Bridge
@@ -15,3 +16,5 @@ A transistor H-bridge is a simple circuit that allows a DC motor to operate in b
 
 This diagram shows the working of the H-bridge according to the control signals sent to the bridge, and the direction of the motor.  
 ![H-Bridge](https://github.com/zaneshreve/ECE387Midterm/blob/master/HBridge.gif)
+
+Following this H-bridge, an additional transistor made use of the Arduino's PWM ability to act as a switch and control the speed of the motor. 
