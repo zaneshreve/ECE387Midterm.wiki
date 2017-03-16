@@ -1,6 +1,6 @@
 # nRF24L01+ Remote Control Car
 
-<img src="https://github.com/zaneshreve/ECE387Midterm/blob/master/Car.jpg" alt="Car Picture" width="400px" height="400px">
+<img src="https://github.com/zaneshreve/ECE387Midterm/blob/master/Car.jpg" alt="Car Picture" width="500px" height="400px">
 
 ## About
 
