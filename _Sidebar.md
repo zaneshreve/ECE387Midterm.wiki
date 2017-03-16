@@ -1,5 +1,5 @@
 * [Home](https://github.com/zaneshreve/ECE387Midterm/wiki)
 * [RF24](https://github.com/zaneshreve/ECE387Midterm/wiki/RF24)
-* [Circuit Wiring](https://github.com/zaneshreve/ECE387Midterm/wiki/Assembly-&-Wiring)
+* [Assembly & Wiring](https://github.com/zaneshreve/ECE387Midterm/wiki/Assembly-&-Wiring)
 * [Code Development](https://github.com/zaneshreve/ECE387Midterm/wiki/Code-Development)
 * [RF24 Library](https://github.com/zaneshreve/ECE387Midterm/wiki/RF24#library-used)
