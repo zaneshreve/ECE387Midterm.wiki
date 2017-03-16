@@ -21,6 +21,7 @@ This diagram shows the working of the H-bridge according to the control signals 
 Following this H-bridge, an additional transistor made use of the Arduino's PWM ability to act as a switch and control the speed of the motor. 
 
 ## Car Wiring
-The RF24 module for the car attaches to the same SPI pins as does the module for the remote, but the two control pins are different; for the car, the RF24 attaches at pins 7 & 8. 
+The RF24 module for the car attaches to the same SPI pins as does the module for the remote, but the two control pins are different; for the car, the RF24 attaches at pins 7 & 8. A servo motor (used for steering) is connected to the Arduino's 5V and ground pins, and attaches at pin 6. Pin 5 is used for PWM to control the speed of the DC motor, and pins 2 & 3 are used as controls for the H-bridge. The DC motor runs off of an external battery (9V), so that it doesn't interfere with the power circuitry/current consumption of the Arduino.
+![Car Wiring](https://github.com/zaneshreve/ECE387Midterm/blob/master/CarDiagram.jpg)
 
 ## Project Evolution
