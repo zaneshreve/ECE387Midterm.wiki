@@ -19,3 +19,5 @@ This diagram shows the working of the H-bridge according to the control signals 
 ![H-Bridge](https://github.com/zaneshreve/ECE387Midterm/blob/master/HBridge.gif)
 
 Following this H-bridge, an additional transistor made use of the Arduino's PWM ability to act as a switch and control the speed of the motor. 
+
+## Project Evolution
