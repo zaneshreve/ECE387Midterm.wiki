@@ -6,7 +6,8 @@ The assembly of the remote is fairly straightforward. The RF24 is connected to t
 ![Remote](https://github.com/zaneshreve/ECE387Midterm/blob/master/RemoteDiagram.jpg)
 
 ## Car
-The assembly of the car is where most of this project's headaches occurred. Initially, I attempted to "create" my own vehicle in the spirit of DIY. However, this proved incredibly challenging and as time was running out on the deadline for this project, I ended up purchasing a cheap RC car from Walmart for its wheels and chassis. I used the existing steering system on this car, but attached my own servo motor in order for steering to be adjusted according to the joystick. 
+The assembly of the car is where most of this project's headaches occurred. Initially, I attempted to "create" my own vehicle in the spirit of DIY. However, this proved incredibly challenging and as time was running out on the deadline for this project, I ended up purchasing a cheap RC car from Walmart for its wheels and chassis. I used the existing steering system on this car, but attached my own servo motor in order for steering to be adjusted according to the joystick. A lot of hot glue and duct tape allowed the servo's arm to be fitted to the steering apparatus, with favorable results.
+
 ![Steering](https://github.com/zaneshreve/ECE387Midterm/blob/master/Steering.jpg)  
 
 I was able to use the exiting drive motor in the rear of the car, but scrapped the existing drive control of the car in favor of my transistor H-bridge. While the end result is not the world's prettiest car, the functionality is what is important.
